@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentNexus Global | Elite Professional Directory</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Abstract Background Elements -->
+    <div class="corporate-bg-mesh"></div>
+
+    <header class="header">
+        <div class="sticky-nav-area">
+            <div class="container nav-container">
+                <a href="#" class="logo">TalentNexus<span class="logo-accent">Global</span></a>
+
+                <!-- Smart Navigation & Filters Placeholder -->
+                <div class="global-search-wrapper hidden-mobile">
+                    <div class="search-input-group">
+                        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="text" placeholder="Search elite professionals..." class="global-search">
+                    </div>
+                    <div class="filter-dropdowns">
+                        <select class="filter-select">
+                            <option>Any Industry</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>Global</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>All Exp. Levels</option>
+                        </select>
+                    </div>
+                </div>
+
+                <nav class="nav">
+                    <a href="#directory" class="nav-link hidden-mobile">Directory</a>
+                    <a href="#" class="btn btn-primary">Join the Elite</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="hero-content container">
+            <div class="trust-badge-hero">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                <span>World-Class Talent Ecosystem</span>
+            </div>
+            <h1 class="hero-title">Find the perfect expert using our <span class="highlight-text">AI Neural
+                    Search.</span></h1>
+            <p class="hero-subtitle">Connecting elite global talent with world-class opportunities in seconds.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="directory" class="directory-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Verified Professionals</h2>
+                    <p>Discover top-tier talent curated by AI.</p>
+                </div>
+
+                <!-- Profile Cards Grid -->
+                <div class="profile-grid" id="profileGrid">
+                    <!-- Skeletons will be initially shown here, then replaced by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Full Profile Modal -->
+    <div class="modal-overlay" id="profileModal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Modal content will be dynamically injected here by app.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">TalentNexus<span class="logo-accent">Global</span></a>
+                <p>The premier destination for world-class freelance professionals and consultants.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Global Offices</h4>
+                <ul>
+                    <li>London, UK</li>
+                    <li>Dubai, UAE</li>
+                    <li>New York, USA</li>
+                    <li>Tokyo, JP</li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Join the Elite</h4>
+                <p>Subscribe for insights on global hiring and top-tier talent trends.</p>
+                <div class="newsletter-input-group">
+                    <input type="email" placeholder="Professional Email">
+                    <button class="btn btn-primary btn-sm">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 TalentNexus Global. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Terms</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
